@@ -7,7 +7,7 @@ echo ">>> Setting up Universal Scraper..."
 echo ">>> [Backend] Setting up Python environment..."
 cd backend
 rm -rf venv
-python3.11 -m venv venv
+python3 -m venv venv
 source venv/bin/activate
 pip install -r requirements.txt
 playwright install chromium

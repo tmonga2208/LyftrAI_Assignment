@@ -1,0 +1,13 @@
+{
+    "static_scraping": true,
+    "dynamic_fallback": true,
+    "javascript_execution": true,
+    "section_parsing": true,
+    "click_interaction": true,
+    "scroll_interaction": true,
+    "noise_reduction": true,
+    "max_depth": 3,
+    "response_formats": [
+        "json"
+    ]
+}
